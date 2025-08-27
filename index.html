@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تصاميم البحرين - تصميم مواقع وتواصل اجتماعي احترافي</title>
+    <style>
+        /*
+        * تصميم CSS مدمج لسهولة التعديل والاختبار
+        * في المشاريع الاحترافية يفضل فصل CSS في ملف خارجي
+        */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            direction: rtl; /* اتجاه الكتابة من اليمين لليسار */
+            text-align: right;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #000000;
+            padding: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #007bff;
+        }
+
+        .nav-links a {
+            color: #000000;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #007bff;
+        }
+
+        .hero {
+            position: relative;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1920x1080.png?text=Creative+Digital+Design') no-repeat center center/cover;
+            height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            background-color: #007bff;
+            color: #ffffff;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #0056b3;
+        }
+
+        .section {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #333;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-item {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .service-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-item img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            margin-top: 20px;
+        }
+
+        .contact-info p {
+            font-size: 18px;
+            margin: 5px 0;
+        }
+
+        footer {
+            background-color: #333;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        .social-icons a {
+            color: #ffffff;
+            font-size: 24px;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">تصاميم البحرين</div>
+                <div class="nav-links">
+                    <a href="#services">خدماتنا</a>
+                    <a href="#portfolio">أعمالنا</a>
+                    <a href="#about">من نحن</a>
+                    <a href="#contact">اتصل بنا</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>تصاميم البحرين | نصنع إبداعك الرقمي</h1>
+            <p>نقدم حلولاً رقمية مبتكرة لمساعدتك على النمو والتميز في عالم الإنترنت.</p>
+            <a href="#contact" class="cta-button">اطلب خدمتك الآن</a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>من نحن؟</h2>
+            <p><strong>تصاميم البحرين</strong> هي شركتك الشريكة في النجاح الرقمي. متخصصون في تقديم أفضل الحلول الإبداعية في عالم التصميم والبرمجة. من تصميم مواقع الويب الاحترافية إلى إدارة محتوى شبكات التواصل الاجتماعي، هدفنا هو بناء هوية رقمية قوية ومميزة لعلامتك التجارية.</p>
+        </div>
+    </section>
+
+    <section id="services" class="section" style="background-color: #e9ecef;">
+        <div class="container">
+            <h2>خدماتنا</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <img src="https://via.placeholder.com/80.png?text=Web+Design" alt="تصميم مواقع ويب">
+                    <h3>تصميم مواقع ويب احترافية</h3>
+                    <p>نصمم ونبرمج مواقع ويب حديثة، متوافقة مع جميع الأجهزة، سهلة الاستخدام، وتلبي أهداف عملك بدقة.</p>
+                </div>
+                <div class="service-item">
+                    <img src="https://via.placeholder.com/80.png?text=Social+Media" alt="تصميم محتوى">
+                    <h3>تصميم محتوى لشبكات التواصل الاجتماعي</h3>
+                    <p>ننشئ محتوى بصري جذاب ومبتكر يتناسب مع هويتك البصرية ويزيد من تفاعل جمهورك على كافة المنصات.</p>
+                </div>
+                <div class="service-item">
+                    <img src="https://via.placeholder.com/80.png?text=Management" alt="إدارة مواقع">
+                    <h3>إدارة المواقع وشبكات التواصل الاجتماعي</h3>
+                    <p>ندير حساباتك ومنصاتك الرقمية بكفاءة عالية، مما يضمن لك حضوراً قوياً ومستمراً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>تواصل معنا</h2>
+            <p>نحن جاهزون لمناقشة مشروعك وتقديم أفضل الحلول. لا تتردد في الاتصال بنا!</p>
+            <div class="contact-info">
+                <p><strong>رقم الاتصال والواتساب:</strong> <a href="tel:+97333375858">0097333375858</a></p>
+                <p><strong>البريد الإلكتروني:</strong> <a href="mailto:Richadvadv@gmail.com">Richadvadv@gmail.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-icons">
+                </div>
+            <p>&copy; 2025 تصاميم البحرين. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
